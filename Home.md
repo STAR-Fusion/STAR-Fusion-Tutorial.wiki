@@ -57,7 +57,20 @@ Our [trinityctat/ctatfusion](https://hub.docker.com/r/trinityctat/ctatfusion/) D
 
 ## Preparing a CTAT Genome Lib
 
+Using the Trinity CTAT ecosystem of tools requires a CTAT genome lib, which is effectively a resource package containing a target genome, reference annotations, and various meta data files that support fusion-finding.  Normally (outside of this tutorial context), you would use a pre-compiled CTAT genome lib provided to you (as indicated in the STAR-Fusion documentation). If you have a different target than the entire human genome, as is the case here, then we would need to build a custom CTAT fusion lib.
 
+To build our custom tutorial-supporting CTAT genome lib, run the following along with using the provided tutorial data files: 
+
+>Below, we refer to ${STAR_FUSION_HOME} as the path to the base installation directory for STAR-Fusion.   In the Docker image, this is set as an environmental variable, so you can refer to it directly as $STAR_FUSION_HOME.  If you're not using Docker, consider setting this as an environmental variable for convenience.  
+
+    % ${STAR_FUSION_HOME}/FusionFilter/prep_genome_lib.pl \
+            --genome_fa minigenome.fa \
+            --gtf minigenome.gtf \
+            --fusion_annot_lib CTAT_HumanFusionLib.mini.dat.gz
+
+    # takes ~5 minutes
+
+Running the above will create a 'ctat_genome_lib_build_dir/' directory and populate it with the reference data, perform blast searches to identify sequence similar sequences, and build some databases that will be leveraged by CTAT fusion tools.
 
 
  

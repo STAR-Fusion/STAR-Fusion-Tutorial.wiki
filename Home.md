@@ -23,6 +23,31 @@ The tutorial includes a small data set that can be leveraged using modest comput
     Meta data:
         CTAT_HumanFusionLib.mini.dat.gz : a small fusion annotation library
 
+Obtain the tutorial data by [downloading it from the tutorial release page](https://github.com/STAR-Fusion/STAR-Fusion-Tutorial/releases/tag/v0.0.1), or you can obtain it using 'git' like so:
 
+    # Optionally, obtain data set using git:
+    % git clone https://github.com/STAR-Fusion/STAR-Fusion-Tutorial.git
+
+
+
+## Software requirements
+
+To run the full tutorial, you would need the following software installed (unless you use Docker (see below)):
+
+* [STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki)
+* [STAR aligner](https://github.com/alexdobin/STAR)
+* [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
+* [GMAP](http://research-pub.gene.com/gmap/)
+* [NCBI BLAST+](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
+
+>Note, each tool above may have it's own additional software installation dependencies, such as samtools, jellyfish, salmon, etc...   It's easiest to just use our Docker image, if that's an option, as everything's already installed in it.
+
+###  Using Docker
+
+Our [trinityctat/ctatfusion](https://hub.docker.com/r/trinityctat/ctatfusion/) Docker image contains all the above tools and their dependencies.  If you have Docker installed, you can use it very effectively here.
+
+
+
+ 
 
 

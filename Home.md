@@ -148,7 +148,7 @@ If you need the IGV software, you can launch it from [here](http://software.broa
 
 This FusionInspector view of the data would look like so:
 
-<img src="images/finspector_bcr--abl1.png" />
+<img src="images/finspector_bcr--abl.png" />
 
 
 

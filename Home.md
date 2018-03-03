@@ -183,7 +183,7 @@ The 'finspector.gmap_trinity_GG.fusions.gff3.bed' can be uploaded into IGV for v
 
 To explore the effect the fusion events have on coding regions of the fused genes, you can run:
 
-%  ${STAR_FUSION_HOME}/STAR-Fusion \
+    %  ${STAR_FUSION_HOME}/STAR-Fusion \
          --left_fq rnaseq_1.fastq.gz \
          --right_fq rnaseq_2.fastq.gz \
          --genome_lib_dir ctat_genome_lib_build_dir \

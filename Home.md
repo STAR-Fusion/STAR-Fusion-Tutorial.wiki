@@ -189,7 +189,7 @@ To explore the effect the fusion events have on coding regions of the fused gene
          --genome_lib_dir ctat_genome_lib_build_dir \
          --examine_coding_effect 
     
-   # takes a second
+     # takes a second
 
 You should now find an output file 'STAR-Fusion_outdir/star-fusion.fusion_predictions.abridged.coding_effect.tsv' that includes additional columns describing the impact of the fusion event on the coding regions.  Below, the extra columns and some examples are shown, with the fields transposed for easy viewing:
 

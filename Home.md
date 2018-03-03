@@ -262,7 +262,7 @@ No...  you can actually have one command that includes all relevant parameters a
 
 ## Closing Remarks
 
-Congratulations on making it through the CTAT Fusion tutorial.  For more information on Trinity CTAT and to stay current with our activities and developments, visit our [Trinity CTAT] page and join our [Google Forum](https://groups.google.com/forum/#!forum/trinity_ctat_users)
+Congratulations on making it through the CTAT Fusion tutorial.  For more information on Trinity CTAT and to stay current with our activities and developments, visit our [Trinity CTAT](https://github.com/NCIP/Trinity_CTAT/wiki) page and join our [Google Forum](https://groups.google.com/forum/#!forum/trinity_ctat_users)
 
 
 

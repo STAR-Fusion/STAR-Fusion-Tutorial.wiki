@@ -104,6 +104,7 @@ RPS6KB1--SNF8          18                 21                 ONLY_REF_SPLICE    
 RP11-208G20.2--PSPHP1  12                 42                 INCL_NON_REF_SPLICE  RP11-208G20.2^RP11-208G20.2  minigenome:6394049:+  PSPHP1^PSPHP1  minigenome:6324196:+  YES_LDAS            73.6407   AA              1.3996            TA               1.8323             INTRACHROMOSOMAL[minigenome:0.07Mb],LOCAL_REARRANGEMENT:+:[69653]
 TOB1--SYNRG            17                 22                 ONLY_REF_SPLICE      TOB1^TOB1                    minigenome:2296883:-  SYNRG^SYNRG    minigenome:1999668:-  YES_LDAS            53.185    GT              1.4566            AG               1.8892             ["FA_CancerSupp","CCLE","INTRACHROMOSOMAL[minigenome:0.24Mb]"]
 ```
+The format of the fusion output is described in the [STAR-Fusion documentation](https://github.com/STAR-Fusion/STAR-Fusion/wiki#Outputs).  The first few columns identify the fused genes and the number of reads supporting the fusion prediction as split-reads or spanning fragments.
 
 
 

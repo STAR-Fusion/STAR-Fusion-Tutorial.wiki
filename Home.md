@@ -106,8 +106,19 @@ TOB1--SYNRG            17                 22                 ONLY_REF_SPLICE    
 ```
 The format of the fusion output is described in the [STAR-Fusion documentation](https://github.com/STAR-Fusion/STAR-Fusion/wiki#Outputs).  The first few columns identify the fused genes and the number of reads supporting the fusion prediction as split-reads or spanning fragments.
 
+## In silico Validation Using FusionInspector
 
+[FusionInspector](https://github.com/FusionInspector/FusionInspector/wiki) performs in silico validation of fusion transcripts by realigning reads to both the whole genome and to fusion contigs where fusion candidate genes are positioned adjacent to one another in the order of their putative fusion event.  Fusion reads that would align **discordantly** in the whole genome should instead align **concordantly** to the fusion contigs.  FusionInspector identifies such reads and re-scores the fusion predictions.  The fusion contigs along with the aligned reads are a useful product for visualizing and inspecting the evidence supporting the fusions.
 
+FusionInspector comes bundled with the STAR-Fusion software and can be launched via the STAR-Fusion interface.  FusionInspector has two modes: 'inspect' or 'validate' mode. In 'inspect' mode, it just aligns the STAR-Fusion identified evidence reads to the fusion contigs for inspection purposes.  In 'validate' mode, it aligns all reads simultaneously to the whole genome and to the fusion contigs to identify those reads that align concordantly as fusion evidence to the fusion contigs.
+
+Run FusionInspector via the STAR-Fusion interface like so:
+
+    %  ${STAR_FUSION_HOME}/STAR-Fusion \
+         --left_fq rnaseq_1.fastq.gz \
+         --right_fq rnaseq_2.fastq.gz \
+         --genome_lib_dir ctat_genome_lib_build_dir \
+         --FusionInspector validate 
 
 
 

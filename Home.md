@@ -119,6 +119,43 @@ Run FusionInspector via the STAR-Fusion interface like so:
          --right_fq rnaseq_2.fastq.gz \
          --genome_lib_dir ctat_genome_lib_build_dir \
          --FusionInspector validate 
+     
+    # takes ~3.5 minutes
 
+All FusionInspector outputs will be found in the directory 'STAR-Fusion_outdir/FusionInspector-validate/'
 
+Examine the files found there:
+
+    %  ls -ltr STAR-Fusion_outdir/FusionInspector-validate/
+
+.
+
+```
+-rw-rw-r-- 1 bhaas bhaas  2929888 Mar  3 01:57 finspector.gtf
+-rw-rw-r-- 1 bhaas bhaas  1097990 Mar  3 01:57 finspector.fa
+-rw-rw-r-- 1 bhaas bhaas     4746 Mar  3 01:57 cytoBand.txt
+-rw-rw-r-- 1 bhaas bhaas   100249 Mar  3 01:57 finspector.bed
+-rw-rw-r-- 1 bhaas bhaas    24617 Mar  3 01:57 finspector.bed.sorted.bed.gz
+-rw-rw-r-- 1 bhaas bhaas      775 Mar  3 01:57 finspector.bed.sorted.bed.gz.tbi
+-rw-rw-r-- 1 bhaas bhaas      677 Mar  3 01:57 finspector.fa.fai
+-rw-rw-r-- 1 bhaas bhaas    22316 Mar  3 02:00 finspector.junction_reads.bam
+-rw-rw-r-- 1 bhaas bhaas     1912 Mar  3 02:00 finspector.junction_reads.bam.bai
+-rw-rw-r-- 1 bhaas bhaas    28032 Mar  3 02:00 finspector.junction_reads.bam.bed
+-rw-rw-r-- 1 bhaas bhaas     5183 Mar  3 02:00 finspector.junction_reads.bam.bed.sorted.bed.gz
+-rw-rw-r-- 1 bhaas bhaas      618 Mar  3 02:00 finspector.junction_reads.bam.bed.sorted.bed.gz.tbi
+-rw-rw-r-- 1 bhaas bhaas    60022 Mar  3 02:00 finspector.spanning_reads.bam
+-rw-rw-r-- 1 bhaas bhaas     2472 Mar  3 02:00 finspector.spanning_reads.bam.bai
+-rw-rw-r-- 1 bhaas bhaas    44395 Mar  3 02:00 finspector.spanning_reads.bam.bed
+-rw-rw-r-- 1 bhaas bhaas    10384 Mar  3 02:00 finspector.spanning_reads.bam.bed.sorted.bed.gz
+-rw-rw-r-- 1 bhaas bhaas      651 Mar  3 02:00 finspector.spanning_reads.bam.bed.sorted.bed.gz.tbi
+-rw-rw-r-- 1 bhaas bhaas 24884733 Mar  3 02:00 finspector.consolidated.cSorted.bam
+-rw-rw-r-- 1 bhaas bhaas     7688 Mar  3 02:00 finspector.consolidated.cSorted.bam.bai
+-rw-rw-r-- 1 bhaas bhaas    11136 Mar  3 02:00 finspector.igv.FusionJuncSpan
+drwxrwxrwx 4 bhaas bhaas     4096 Mar  3 02:00 fi_workdir
+-rw-rw-r-- 1 bhaas bhaas   140803 Mar  3 02:00 finspector.fusion_predictions.final
+-rw-rw-r-- 1 bhaas bhaas     4739 Mar  3 02:00 finspector.fusion_predictions.final.abridged
+-rw-rw-r-- 1 bhaas bhaas     4975 Mar  3 02:00 finspector.fusion_predictions.final.abridged.FFPM
+-rw-rw-r-- 1 bhaas bhaas    12708 Mar  3 02:00 finspector.fusion_inspector_web.json
+-rw-rw-r-- 1 bhaas bhaas     7898 Mar  3 02:00 finspector.fusion_predictions.final.abridged.FFPM.annotated
+```
 

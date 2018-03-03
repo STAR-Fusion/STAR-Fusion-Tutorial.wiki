@@ -169,7 +169,7 @@ Use [Trinity](http://trinityrnaseq.github.io) to de novo reconstruct fusion tran
     
 Now, reexamine the contents of the 'STAR-Fusion_outdir/FusionInspector-validate/' directory:
 
-    % ls -ltr ls -ltr STAR-Fusion_outdir/FusionInspector-validate/
+    % ls -ltr STAR-Fusion_outdir/FusionInspector-validate/
 
 You'll find additional outputs:
 

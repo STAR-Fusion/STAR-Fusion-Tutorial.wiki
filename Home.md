@@ -248,3 +248,21 @@ You should now find an output file 'STAR-Fusion_outdir/star-fusion.fusion_predic
 24	Sulfatase-PARTIAL|~176-374|3.5e-52^Phosphodiest-PARTIAL|~176-320|0.00054^Mannosyl_trans2|187-211|1.1^DUF4976|377-395|0.023^DUF5082|420-444|0.5^DUF3740|528-664|2.7e-52^CCDC73|619-667|8.5e-05^DUF5082|631-654|0.001^DUF3740|693-709|5.6^Mannosyl_trans2|745-793|0.00023^DUF4976|777-815|0.0014
 ```
 
+## Do we really have to run each fusion analysis step separately as in the tutorial above?
+
+No...  you can actually have one command that includes all relevant parameters and you can run STAR-Fusion followed by FusionInspector, de novo reconstruction, and explore coding region impacts like so:
+
+    %  ${STAR_FUSION_HOME}/STAR-Fusion \
+         --left_fq rnaseq_1.fastq.gz \
+         --right_fq rnaseq_2.fastq.gz \
+         --genome_lib_dir ctat_genome_lib_build_dir \
+         --FusionInspector validate \
+         --denovo_reconstruct \
+         --examine_coding_effect
+
+## Closing Remarks
+
+Congratulations on making it through the CTAT Fusion tutorial.  For more information on Trinity CTAT and to stay current with our activities and developments, visit our [Trinity CTAT] page and join our [Google Forum](https://groups.google.com/forum/#!forum/trinity_ctat_users)
+
+
+

@@ -128,34 +128,28 @@ Examine the files found there:
 
     %  ls -ltr STAR-Fusion_outdir/FusionInspector-validate/
 
-.
 
-```
--rw-rw-r-- 1 bhaas bhaas  2929888 Mar  3 01:57 finspector.gtf
--rw-rw-r-- 1 bhaas bhaas  1097990 Mar  3 01:57 finspector.fa
--rw-rw-r-- 1 bhaas bhaas     4746 Mar  3 01:57 cytoBand.txt
--rw-rw-r-- 1 bhaas bhaas   100249 Mar  3 01:57 finspector.bed
--rw-rw-r-- 1 bhaas bhaas    24617 Mar  3 01:57 finspector.bed.sorted.bed.gz
--rw-rw-r-- 1 bhaas bhaas      775 Mar  3 01:57 finspector.bed.sorted.bed.gz.tbi
--rw-rw-r-- 1 bhaas bhaas      677 Mar  3 01:57 finspector.fa.fai
--rw-rw-r-- 1 bhaas bhaas    22316 Mar  3 02:00 finspector.junction_reads.bam
--rw-rw-r-- 1 bhaas bhaas     1912 Mar  3 02:00 finspector.junction_reads.bam.bai
--rw-rw-r-- 1 bhaas bhaas    28032 Mar  3 02:00 finspector.junction_reads.bam.bed
--rw-rw-r-- 1 bhaas bhaas     5183 Mar  3 02:00 finspector.junction_reads.bam.bed.sorted.bed.gz
--rw-rw-r-- 1 bhaas bhaas      618 Mar  3 02:00 finspector.junction_reads.bam.bed.sorted.bed.gz.tbi
--rw-rw-r-- 1 bhaas bhaas    60022 Mar  3 02:00 finspector.spanning_reads.bam
--rw-rw-r-- 1 bhaas bhaas     2472 Mar  3 02:00 finspector.spanning_reads.bam.bai
--rw-rw-r-- 1 bhaas bhaas    44395 Mar  3 02:00 finspector.spanning_reads.bam.bed
--rw-rw-r-- 1 bhaas bhaas    10384 Mar  3 02:00 finspector.spanning_reads.bam.bed.sorted.bed.gz
--rw-rw-r-- 1 bhaas bhaas      651 Mar  3 02:00 finspector.spanning_reads.bam.bed.sorted.bed.gz.tbi
--rw-rw-r-- 1 bhaas bhaas 24884733 Mar  3 02:00 finspector.consolidated.cSorted.bam
--rw-rw-r-- 1 bhaas bhaas     7688 Mar  3 02:00 finspector.consolidated.cSorted.bam.bai
--rw-rw-r-- 1 bhaas bhaas    11136 Mar  3 02:00 finspector.igv.FusionJuncSpan
-drwxrwxrwx 4 bhaas bhaas     4096 Mar  3 02:00 fi_workdir
--rw-rw-r-- 1 bhaas bhaas   140803 Mar  3 02:00 finspector.fusion_predictions.final
--rw-rw-r-- 1 bhaas bhaas     4739 Mar  3 02:00 finspector.fusion_predictions.final.abridged
--rw-rw-r-- 1 bhaas bhaas     4975 Mar  3 02:00 finspector.fusion_predictions.final.abridged.FFPM
--rw-rw-r-- 1 bhaas bhaas    12708 Mar  3 02:00 finspector.fusion_inspector_web.json
--rw-rw-r-- 1 bhaas bhaas     7898 Mar  3 02:00 finspector.fusion_predictions.final.abridged.FFPM.annotated
-```
+The most relevant output files include:
+
+    finspector.fusion_predictions.final # the 'in silico validated' fusion predictions
+    finspector.fusion_predictions.final.abridged.FFPM.annotated  # the abridged version including annotations
+
+and files that are useful for viewing in IGV:
+
+    finspector.bed  # reference transcript structure annotations in BED format
+    finspector.consolidated.cSorted.bam # reads aligned to the fusion contigs
+    finspector.junction_reads.bam # junction / split-reads supporting fusions
+    finspector.spanning_reads.bam # fusion spanning fragment evidence 
+
+
+Load these files into IGV for inspecting the evidence supporting the fusions.
+
+If you need the IGV software, you can launch it from [here](http://software.broadinstitute.org/software/igv/download) - just find the 'Launch' button in the center of that linked web page.
+
+This FusionInspector view of the data would look like so:
+
+<img src="images/finspector_bcr--abl1.png" />
+
+
+
 

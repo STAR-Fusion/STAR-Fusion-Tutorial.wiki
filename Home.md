@@ -165,5 +165,18 @@ Use [Trinity](http://trinityrnaseq.github.io) to de novo reconstruct fusion tran
      
     # takes ~5 minutes
     
+Now, reexamine the contents of the 'STAR-Fusion_outdir/FusionInspector-validate/' directory:
+
+    % ls -ltr ls -ltr STAR-Fusion_outdir/FusionInspector-validate/
+
+You'll find additional outputs:
+
+    finspector.gmap_trinity_GG.fusions.fasta # de novo reconstructed fusion transcripts
+    finspector.gmap_trinity_GG.fusions.gff3.bed # fusion transcript structure in the fusion contig context
+
+The 'finspector.gmap_trinity_GG.fusions.gff3.bed' can be uploaded into IGV for viewing along with the read evidence.
+
+
+## Fusion Coding Effect
 
 

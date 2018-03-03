@@ -150,6 +150,20 @@ This FusionInspector view of the data would look like so:
 
 <img src="images/finspector_bcr--abl.png" />
 
+More details about FusionInspector can be found on the [FusionInspector documentation wiki](https://github.com/FusionInspector/FusionInspector/wiki).
 
+## De novo Reconstruct Fusion Transcripts
+
+Use [Trinity](http://trinityrnaseq.github.io) to de novo reconstruct fusion transcripts like so:
+
+    %  ${STAR_FUSION_HOME}/STAR-Fusion \
+         --left_fq rnaseq_1.fastq.gz \
+         --right_fq rnaseq_2.fastq.gz \
+         --genome_lib_dir ctat_genome_lib_build_dir \
+         --FusionInspector validate \
+         --denovo_reconstruct
+     
+    # takes ~5 minutes
+    
 
 

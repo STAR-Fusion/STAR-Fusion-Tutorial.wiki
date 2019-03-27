@@ -54,7 +54,7 @@ Our [trinityctat/ctatfusion](https://hub.docker.com/r/trinityctat/ctatfusion/) D
     # The above should put you into the Docker environment.  
     # Then go to the /data directory, where you'll find the tutorial data
     
-    %  cd /data
+    %  cd /data/STAR-Fusion-Tutorial
 
 ## Preparing a CTAT Genome Lib
 

@@ -49,11 +49,12 @@ Our [trinityctat/ctatfusion](https://hub.docker.com/r/trinityctat/ctatfusion/) D
     # First, cd into the STAR-Fusion-Tutorial directory (or whatever it's named in your download)
     # Then, run Docker like so:
     
-    docker run --rm -it -v `pwd`:/data trinityctat/ctatfusion:latest bash
+    %  docker run --rm -it -v `pwd`:/data trinityctat/ctatfusion:latest bash
 
     # The above should put you into the Docker environment.  
     # Then go to the /data directory, where you'll find the tutorial data
-    cd /data
+    
+    %  cd /data
 
 ## Preparing a CTAT Genome Lib
 

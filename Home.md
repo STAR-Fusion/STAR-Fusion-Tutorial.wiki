@@ -49,7 +49,7 @@ Our [trinityctat/ctatfusion](https://hub.docker.com/r/trinityctat/starfusion/) D
     # First, cd into the STAR-Fusion-Tutorial directory (or whatever it's named in your download)
     # Then, run Docker like so:
     
-    %  docker run --rm -it -v `pwd`:/data trinityctat/starfusion:latest bash
+    %  docker run --rm -it -v `pwd`:/data -v /tmp:/tmp trinityctat/starfusion:latest bash
 
     # The above should put you into the Docker environment.  
     # Then go to the /data directory, where you'll find the tutorial data
@@ -64,10 +64,11 @@ To build our custom tutorial-supporting CTAT genome lib, run the following along
 
 >Below, we refer to ${STAR_FUSION_HOME} as the path to the base installation directory for STAR-Fusion.   In the Docker image, this is set as an environmental variable, so you can refer to it directly as $STAR_FUSION_HOME.  If you're not using Docker, consider setting this as an environmental variable for convenience.  
 
-    % ${STAR_FUSION_HOME}/FusionFilter/prep_genome_lib.pl \
-            --genome_fa minigenome.fa \
-            --gtf minigenome.gtf \
-            --fusion_annot_lib CTAT_HumanFusionLib.mini.dat.gz
+    %  ${STAR_FUSION_HOME}/ctat-genome-lib-builder/prep_genome_lib.pl \
+               --genome_fa minigenome.fa  \
+               --gtf minigenome.gtf \
+               --fusion_annot_lib CTAT_HumanFusionLib.mini.dat.gz \
+               --dfam_db human
 
     # takes ~5 minutes
 

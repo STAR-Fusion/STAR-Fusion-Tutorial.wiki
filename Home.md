@@ -140,7 +140,7 @@ The most relevant output files include:
 and files that are useful for viewing in IGV:
 
     finspector.bed  # reference transcript structure annotations in BED format
-    finspector.consolidated.cSorted.bam # reads aligned to the fusion contigs
+    finspector.consolidated.bam # reads aligned to the fusion contigs
     finspector.junction_reads.bam # junction / split-reads supporting fusions
     finspector.spanning_reads.bam # fusion spanning fragment evidence 
 

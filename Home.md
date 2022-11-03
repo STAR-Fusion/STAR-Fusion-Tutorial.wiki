@@ -93,7 +93,7 @@ By default, the outputs are written to a subdirectory 'STAR-Fusion_outdir', wher
 
 Take a look at the format of the abridged output file:
 
-   %  head STAR-Fusion_outdir/star-fusion.fusion_predictions.abridged.tsv  | column -t 
+   %  head STAR-Fusion_outdir/star-fusion.fusion_predictions.abridged.tsv 
 
 ```
 #FusionName            JunctionReadCount  SpanningFragCount  SpliceType           LeftGene                     LeftBreakpoint        RightGene      RightBreakpoint       LargeAnchorSupport  FFPM      LeftBreakDinuc  LeftBreakEntropy  RightBreakDinuc  RightBreakEntropy  annots

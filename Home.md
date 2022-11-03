@@ -123,7 +123,7 @@ Run FusionInspector via the STAR-Fusion interface like so:
          --genome_lib_dir ctat_genome_lib_build_dir \
          --FusionInspector validate 
      
-    # takes ~3.5 minutes
+    # takes ~10 minutes
 
 All FusionInspector outputs will be found in the directory 'STAR-Fusion_outdir/FusionInspector-validate/'
 

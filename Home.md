@@ -75,6 +75,8 @@ To build our custom tutorial-supporting CTAT genome lib, run the following along
 
 Running the above will create a 'ctat_genome_lib_build_dir/' directory and populate it with the reference data, perform blast searches to identify sequence similar sequences, and build some databases that will be leveraged by CTAT fusion tools.
 
+>IMPORTANT: This ctat genome lib should only be used with this tutorial. It is not complete and will not allow for good performance with regular data sets. While it takes an hour to build the above abridged genome lib, it can take a much longer time (a day or more) for building the comprehensive genome lib - which is why we suggest using the downloadable plug-n-play version for standard use where possible.
+
 ## Predict Fusions Using STAR-Fusion
 
 Run STAR-Fusion to predict fusions like so:

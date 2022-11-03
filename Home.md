@@ -68,11 +68,10 @@ To build our custom tutorial-supporting CTAT genome lib, run the following along
                --genome_fa minigenome.fa  \
                --gtf minigenome.gtf \
                --fusion_annot_lib CTAT_HumanFusionLib.mini.dat.gz \
-               --dfam_db human
+               --dfam_db human \
+               --pfam_db current
 
-    # takes ~5 minutes
-
->Optional, if you want to include Pfam domain information and have [Pfam](https://pfam.xfam.org/) locally installed, you can include the parameter '--pfam_db /path/to/Pfam-A.hmm'
+    # takes ~45 minutes
 
 Running the above will create a 'ctat_genome_lib_build_dir/' directory and populate it with the reference data, perform blast searches to identify sequence similar sequences, and build some databases that will be leveraged by CTAT fusion tools.
 

@@ -44,12 +44,12 @@ To run the full tutorial, you would need the following software installed (unles
 
 ###  Using Docker
 
-Our [trinityctat/ctatfusion](https://hub.docker.com/r/trinityctat/ctatfusion/) Docker image contains all the above tools and their dependencies.  If you have Docker installed, you can use it very effectively here.
+Our [trinityctat/ctatfusion](https://hub.docker.com/r/trinityctat/starfusion/) Docker image contains all the above tools and their dependencies.  If you have Docker installed, you can use it very effectively here.
 
     # First, cd into the STAR-Fusion-Tutorial directory (or whatever it's named in your download)
     # Then, run Docker like so:
     
-    %  docker run --rm -it -v `pwd`:/data trinityctat/ctatfusion:latest bash
+    %  docker run --rm -it -v `pwd`:/data trinityctat/starfusion:latest bash
 
     # The above should put you into the Docker environment.  
     # Then go to the /data directory, where you'll find the tutorial data
